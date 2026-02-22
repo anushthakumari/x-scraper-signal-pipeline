@@ -1,0 +1,20 @@
+{
+    "user_data_dir": "C:\\Users\\sande\\AppData\\Local\\Google\\Chrome\\User Data1",
+    "user_profile": "Default",
+    "chrome_driver_path":"C:\\chromedriver-win64\\chromedriver.exe",
+    "chrome_arguments": [
+        "--start-maximized",
+        "--no-sandbox"
+    ],
+    "hashtags":[
+        "sensex",
+        "nifty50",
+        "intraday",
+        "banknifty"
+    ],
+    "tweet_limit_per_hashtag":10,
+    "data_dir_path": "data",
+    "json_data_dir_name": "jsons",
+    "parquest_data_dir_name": "parquets",
+    "feature_data_dir_name": "features"
+}
